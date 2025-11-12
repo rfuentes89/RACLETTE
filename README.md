@@ -22,6 +22,15 @@ The **RACLETTE** dataset combines *Computational Fluid Dynamics (CFD)* simulatio
 
 ---
 
+## Goals
+
+- Provide realistic, reproducible synthetic **4D/5D Flow MRI** data with **known ground truth**  
+- Enable **quantitative benchmarking** of reconstruction and analysis algorithms  
+- Support **reproducibility** and **transparency** in MRI flow research  
+- Bridge the **CFD** and **MRI physics** communities through open, standardized data
+
+---
+
 ## Planned Dataset Families
 
 | Dataset | Description | Target size | Status |
@@ -64,7 +73,7 @@ A preview of the upcoming **5D Flow dataset** is available here:
 - [Case Study – Free-breathing 5D Flow MRI](Documentation/FreeBreathingTeaser)
 
 This study demonstrates the integration of realistic respiratory motion into synthetic CFD-enhanced MRI data.  
-Self-gated reconstructions using two to three respiratory bins achieved the lowest velocity errors (nRMSEᵥ ≈ 0.42), illustrating the value of RACLETTE data for benchmarking MRI strategies.
+Self-gated reconstructions using two to three respiratory bins have the lowest velocity errors, in agreeming with current clinical 5D Flow binning approaches, illustrating the value of RACLETTE data for benchmarking MRI strategies.
 
 A small teaser sample is provided under [`FreeBreathingTeaser/data`](Documentation/FreeBreathingTeaser/data) for testing file formats and loaders.
 
@@ -72,14 +81,6 @@ A small teaser sample is provided under [`FreeBreathingTeaser/data`](Documentati
   <img src="Documentation/Figures/breathing_phases_corrected.png" width="70%">
   <figcaption><em>Figure 2 – Examples of synthetic 5D Flow MRI datasets (breathing motion).</em></figcaption>
 </figure>
----
-
-## Goals
-
-- Provide realistic, reproducible synthetic **4D/5D Flow MRI** data with **known ground truth**  
-- Enable **quantitative benchmarking** of reconstruction and analysis algorithms  
-- Support **reproducibility** and **transparency** in MRI flow research  
-- Bridge the **CFD** and **MRI physics** communities through open, standardized data
 
 ---
 
