@@ -7,21 +7,17 @@
 
 We introduce **RACLETTE** (**R**ealistic Synthetic **A**ortic 4D/5D Flow MRI with **C**omputational **E**nhancement for **T**raining and **Te**sting Algorithms), a collection of CFD-enhanced synthetic 4D and 5D Flow MRI datasets designed for benchmarking image reconstruction, segmentation, and hemodynamic quantification algorithms.
 
-The data generation method was originally presented at the [9th International Workshop on Simulation and Synthesis in Medical Imaging (SASHIMI 2024)](https://2024.sashimi-workshop.org/), the project is currently being expanded into a comprehensive, openly available resource for the cardiovascular MRI community.
+The data generation method ([Dirix et al. (a), 2024](https://link.springer.com/chapter/10.1007/978-3-031-73281-2_15)) was originally presented at the [9th International Workshop on Simulation and Synthesis in Medical Imaging (SASHIMI 2024)](https://2024.sashimi-workshop.org/), the project is currently being expanded into a comprehensive, openly available resource for the cardiovascular MRI community.
 
 ---
 
 ## Overview
 
-The **RACLETTE** dataset combines *Computational Fluid Dynamics (CFD)* simulations with *MRI signal modeling* to generate realistic synthetic datasets with known ground truth. These datasets enable controlled evaluation and comparison of algorithms under reproducible conditions.
-
-<div style="text-align:center;">
-  <img src="Documentation/Figures/cardiac_phases_corrected.png" width="70%">
-</div>
+The **RACLETTE** dataset combines *Computational Fluid Dynamics (CFD)* simulations with *MRI signal modeling* to generate realistic synthetic datasets with known ground truth. Such datasets enable controlled evaluation and comparison of algorithms under reproducible conditions ([Dirix et al. (b), 2024](https://www.nature.com/articles/s41598-024-70449-9)).
 
 <figure style="text-align:center;">
   <img src="Documentation/Figures/cardiac_phases_corrected.png" width="70%">
-  <figcaption><em>Figure 1 – Cardiac phase subdivision used in RACLETTE.</em></figcaption>
+  <figcaption><em>Figure 1 – Examples of synthetic 4D Flow MRI datasets.</em></figcaption>
 </figure>
 
 ---
