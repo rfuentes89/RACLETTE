@@ -107,7 +107,7 @@ RACLETTE type datasets have supported or are associated with several contributio
 - **Citation:** - please cite RACLETTE and the accompanying SASHIMI 2024 paper as specified in [`CITATION.cff`](./CITATION.cff).
 
     **Dataset / Repository**  
-    > Dirix, P., Jacobs, L., Buoso, S., & Kozerke, S. (2026).  
+    > Dirix, P., Buoso, S., & Kozerke, S. (2026).  
     > *RACLETTE: Realistic Synthetic Aortic 4D/5D Flow MRI with Computational Enhancement for Training and Testing Algorithms.*  
     > GitLab Repository: https://gitlab.ethz.ch/ibt-cmr/publications/raclette
     > Version 1.0.0, released May 9, 2026.
