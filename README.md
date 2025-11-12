@@ -106,17 +106,17 @@ RACLETTE type datasets have supported or are associated with several contributio
   The datasets are provided for research and educational use; commercial use is not permitted without explicit permission.  
 - **Citation:** - please cite RACLETTE and the accompanying SASHIMI 2024 paper as specified in [`CITATION.cff`](./CITATION.cff).
 
-**Dataset / Repository**  
-> Dirix, P., Jacobs, L., Buoso, S., & Kozerke, S. (2026).  
-> *RACLETTE: Realistic Synthetic Aortic 4D/5D Flow MRI with Computational Enhancement for Training and Testing Algorithms.*  
-> GitLab Repository: https://gitlab.ethz.ch/ibt-cmr/publications/raclette
-> Version 1.0.0, released May 9, 2026.
+    **Dataset / Repository**  
+    > Dirix, P., Jacobs, L., Buoso, S., & Kozerke, S. (2026).  
+    > *RACLETTE: Realistic Synthetic Aortic 4D/5D Flow MRI with Computational Enhancement for Training and Testing Algorithms.*  
+    > GitLab Repository: https://gitlab.ethz.ch/ibt-cmr/publications/raclette
+    > Version 1.0.0, released May 9, 2026.
 
-**Conference paper**  
-> Dirix, P., Jacobs, L., Buoso, S., & Kozerke, S. (2024, October).  
-> *Synthesizing Scalable CFD-Enhanced Aortic 4D Flow MRI for Assessing Accuracy and Precision of Deep-Learning Image Reconstruction and Segmentation Tasks.*  
-> In *International Workshop on Simulation and Synthesis in Medical Imaging* (pp. 157–166). Cham: Springer Nature Switzerland.  
-> https://doi.org/10.1007/978-3-031-73281-2_15
+    **Conference paper**  
+    > Dirix, P., Jacobs, L., Buoso, S., & Kozerke, S. (2024, October).  
+    > *Synthesizing Scalable CFD-Enhanced Aortic 4D Flow MRI for Assessing Accuracy and Precision of Deep-Learning Image Reconstruction and Segmentation Tasks.*  
+    > In *International Workshop on Simulation and Synthesis in Medical Imaging* (pp. 157–166). Cham: Springer Nature Switzerland.  
+    > https://doi.org/10.1007/978-3-031-73281-2_15
 
 - **Contact:** please open an issue for questions, feedback, or collaboration requests
 
