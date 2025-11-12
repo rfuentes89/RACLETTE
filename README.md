@@ -35,6 +35,8 @@ These datasets enable controlled evaluation and comparison of algorithms under r
  
 Data and code will be released progressively as they are finalized and verified.
 
+- [x] Pipeline validation
+
 | Date | Milestone |
 |:------|:-----------|
 | **Q2-Q3/2024** - [x] | Original CFD-enhancement methodology for synthetic aortic 4D Flow MRI |
