@@ -1,5 +1,5 @@
 <div style="text-align:center;">
-  <img src="Documentation/Figures/logo_.png" alt="RACLETTE teaser" width="70%">
+  <img src="Documentation/Figures/logo_.png" width="70%">
 </div>
 
 
@@ -14,6 +14,15 @@ The data generation method was originally presented at the [9th International Wo
 ## Overview
 
 The **RACLETTE** dataset combines *Computational Fluid Dynamics (CFD)* simulations with *MRI signal modeling* to generate realistic synthetic datasets with known ground truth. These datasets enable controlled evaluation and comparison of algorithms under reproducible conditions.
+
+<div style="text-align:center;">
+  <img src="Documentation/Figures/cardiac_phases_corrected.png" width="70%">
+</div>
+
+<figure style="text-align:center;">
+  <img src="Documentation/Figures/cardiac_phases_corrected.png" width="70%">
+  <figcaption><em>Figure 1 – Cardiac phase subdivision used in RACLETTE.</em></figcaption>
+</figure>
 
 ---
 
