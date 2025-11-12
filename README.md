@@ -1,5 +1,5 @@
 <div style="text-align:center;">
-  <img src="logo_.png" alt="RACLETTE teaser" width="70%">
+  <img src="Documentation/Figures/logo_.png" alt="RACLETTE teaser" width="70%">
 </div>
 
 
@@ -13,8 +13,7 @@ The data generation method was originally presented at the [9th International Wo
 
 ## Overview
 
-The **RACLETTE** framework combines *Computational Fluid Dynamics (CFD)* simulations with *numerical MRI signal modeling* to generate realistic synthetic datasets with known ground truth.  
-These datasets enable controlled evaluation and comparison of algorithms under reproducible conditions.
+The **RACLETTE** dataset combines *Computational Fluid Dynamics (CFD)* simulations with *MRI signal modeling* to generate realistic synthetic datasets with known ground truth. These datasets enable controlled evaluation and comparison of algorithms under reproducible conditions.
 
 ---
 
@@ -34,8 +33,6 @@ These datasets enable controlled evaluation and comparison of algorithms under r
 **Planned full public release:** **9th May 2026**, aligned with the *ISMRM & ISMRT Annual Meeting 2026*.
  
 Data and code will be released progressively as they are finalized and verified.
-
-- [x] Pipeline validation
 
 | Date | Milestone |
 |:------|:-----------|
