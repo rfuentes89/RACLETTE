@@ -6,7 +6,7 @@ This repository will contain code & data currently being curated.
 
 ![Alt text](logo_.png)
 
-<p align="center" width="100%">
+<p align="right" width="100%">
   <img width="33%" src="logo_.png" />
 </p>
 
