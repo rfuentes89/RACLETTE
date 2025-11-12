@@ -37,8 +37,8 @@ Data and code will be released progressively as they are finalized and verified.
 
 | Date | Milestone |
 |:------|:-----------|
-| **Q2-Q3/2024** | Original CFD-enhancement methodology for synthetic aortic 4D Flow MRI |
-| **08/2024** | Demonstration of the potential of synthetic 4D Flow MRI datasets for improving image acquisition ([Scientific Reports](https://www.nature.com/articles/s41598-024-70449-9))| [x] |
+| **Q2-Q3/2024** [x] | Original CFD-enhancement methodology for synthetic aortic 4D Flow MRI |
+| **08/2024** | Demonstration of the potential of synthetic 4D Flow MRI datasets for improving image acquisition ([Scientific Reports](https://www.nature.com/articles/s41598-024-70449-9))|
 | **09/2024** | Digital twinning of the Circle of Willis using CFD ([ECCOMAS 2024](https://eccomas2024.org/))|
 | **10/2024** | Presentation of the first CFD-enhanced 4D Flow MRI synthetic dataset ([SASHIMI 2024](https://2024.sashimi-workshop.org/))|
 | **10/2024 - 02/2025** | Aortic 4D Flow MRI data generation trial (~30 virtual subjects) |
