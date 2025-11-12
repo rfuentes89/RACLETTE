@@ -7,17 +7,7 @@
 
 We introduce **RACLETTE** (**R**ealistic Synthetic **A**ortic 4D/5D Flow MRI with **C**omputational **E**nhancement for **T**raining and **Te**sting Algorithms), a collection of CFD-enhanced synthetic 4D and 5D Flow MRI datasets designed for benchmarking image reconstruction, segmentation, and hemodynamic quantification algorithms.
 
-Originally presented at the [9th International Workshop on Simulation and Synthesis in Medical Imaging (SASHIMI 2024)](https://2024.sashimi-workshop.org/), the project is being expanded into a comprehensive, openly available resource for the cardiovascular MRI community.
-
----
-
-## Project Status
-
-**Current phase:** data generation and curation in progress  
-**Planned public release:** **9 May 2026**, aligned with the *ISMRM & ISMRT Annual Meeting 2026* in Singapore.
-
-This repository currently contains project documentation, structure definitions, and teaser material.  
-Data and code will be released progressively as they are finalized and verified.
+The data generation method was originally presented at the [9th International Workshop on Simulation and Synthesis in Medical Imaging (SASHIMI 2024)](https://2024.sashimi-workshop.org/), the project is currently being expanded into a comprehensive, openly available resource for the cardiovascular MRI community.
 
 ---
 
@@ -32,22 +22,36 @@ These datasets enable controlled evaluation and comparison of algorithms under r
 
 | Dataset | Description | Target size | Status |
 |:---------|:-------------|:-------------|:--------|
-| **Aortic 4D Flow** | Time-resolved volumetric velocity fields with CFD-based realism | ≈ 500 synthetic subjects | Generation in progress |
-| **Aortic 5D Flow** | Respiratory-resolved synthetic MRI (cardiac × breathing motion) | ≈ 100 cases | Generation in progress |
-| **Cerebrovascular 4D Flow** | High-resolution synthetic flow in the Circle of Willis | ≈ 50 cases | Model preparation |
+| **Aortic 4D Flow** | Aortic time-resolved synthentic MRI (cardiac motion) | ≈ 120 virtual subjects | Generation in progress |
+| **Aortic 5D Flow** | Aortic respiratory-resolved synthetic MRI (cardiac × breathing motion) | ≈ 30 virtual subjects | Generation in progress |
+| **Cerebrovascular 4D Flow** | Time-resolved synthentic MRI of the Circle of Willis | ≈ 20 virtual subjects | Model preparation |
 
 ---
 
-## Roadmap
+## Project Status
+
+**Current phase:** data generation and curation in progress  
+**Planned full public release:** **9th May 2026**, aligned with the *ISMRM & ISMRT Annual Meeting 2026*.
+ 
+Data and code will be released progressively as they are finalized and verified.
 
 | Date | Milestone |
 |:------|:-----------|
-| **Q4 2025** | Finalize simulation pipelines and dataset schemas |
-| **Q1 2026** | Quality control and metadata consolidation |
-| **9 May 2026** | **Public release (v1.0)** – datasets, loaders, and documentation |
-| **Post-release** | Extended cohorts, additional physics models, benchmark scripts |
-
+| **Q2-Q3/2024** | Original CFD-enhancement methodology for synthetic aortic 4D Flow MRI |
+| **08/2024** | Demonstration of the potential of synthetic 4D Flow MRI datasets for improving image acquisition ([Scientific Reports](https://www.nature.com/articles/s41598-024-70449-9))| [x] |
+| **09/2024** | Digital twinning of the Circle of Willis using CFD ([ECCOMAS 2024](https://eccomas2024.org/))|
+| **10/2024** | Presentation of the first CFD-enhanced 4D Flow MRI synthetic dataset ([SASHIMI 2024](https://2024.sashimi-workshop.org/))|
+| **10/2024 - 02/2025** | Aortic 4D Flow MRI data generation trial (~30 virtual subjects) |
+| **09/2025** | Demonstration of the potential of synthetic 4D Flow MRI datasets for training deep learning segmentation algorithms ([ISMRM 2025](https://www.ismrm.org/25m/)) |
+| **02 - 11/2025** | Improvements on registration, morphing and data blending |
+| **11/2025** | Addition of breathing motion to expand data generation to 5D Flow MRI (submission to [ISMRM 2026](https://www.ismrm.org/26m/)) |
+| **11/2025** | Demonstration of the potential of synthetic 5D Flow MRI datasets for training deep learning reconstruction algorithms (submission to [ISMRM 2026](https://www.ismrm.org/26m/)) |
+| **11/2025-05/2026** | Final data generation for aortic 4D and 5D Flow MRI |
+| **11/2025-05/2026** | Expansion of synthetic data generation to simulated cerebrovascular virtual subjects |
+| **9 May 2026** | **Public release (v1.0)** – datasets, loaders, documentation and examples |
+| **Post-release** | To be defined. |
 ---
+
 
 ## Case Study (Teaser)
 
