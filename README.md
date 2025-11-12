@@ -8,6 +8,10 @@ This repository will contain code & data currently being curated.
 
 <center> <img width="33%" src="logo_.png" /> <center>
 
+<p align="center">
+  <img src="logo_.png" alt="RACLETTE teaser" width="600">
+</p>
+
 # RACLETTE: **R**ealistic Synthetic **A**ortic 4D/5D Flow MRI with **C**omputational **E**nhancement for **T**raining and **Te**sting Algorithms
 
 We introduce **RACLETTE** (**R**ealistic Synthetic **A**ortic 4D/5D Flow MRI with **C**omputational **E**nhancement for **T**raining and **Te**sting Algorithms), a collection of CFD-enhanced synthetic 4D and 5D Flow MRI datasets designed for benchmarking image reconstruction, segmentation, and hemodynamic quantification algorithms.
@@ -67,5 +71,31 @@ A small teaser sample will be provided under [`data/teasers/`](./data/teasers/) 
 
 ---
 
-## Repository Layout
+## Goals
 
+- Provide realistic, reproducible synthetic **4D/5D Flow MRI** data with **known ground truth**  
+- Enable **quantitative benchmarking** of reconstruction and analysis algorithms  
+- Support **reproducibility** and **transparency** in MRI flow research  
+- Bridge the **CFD** and **MRI physics** communities through open, standardized data
+
+---
+
+## Related Work
+
+RACLETTE datasets have supported or are associated with several contributions:
+- *SASHIMI 2024* – Presentation of the RACLETTE framework  
+- *ISMRM 2026 (submitted)* – Synthetic 5D Flow MRI for free-breathing reconstruction benchmarking  
+- Ongoing work on turbulence modeling, motion encoding, and physics-informed reconstruction
+
+---
+
+## Release Information
+
+- **Dataset release:** 9 May 2026  
+- **License:** CC BY-NC 4.0 (to be confirmed)  
+- **Citation:** `CITATION.cff` will be added at release  
+- **Contact:** please open an issue for questions, feedback, or collaboration requests
+
+---
+
+> *RACLETTE brings together fluid dynamics and MRI physics – bridging simulation realism with imaging reconstruction.*
