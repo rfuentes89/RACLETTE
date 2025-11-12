@@ -99,9 +99,25 @@ RACLETTE type datasets have supported or are associated with several contributio
 
 ## Release Information
 
-- **Dataset release:** May 2026  
-- **License:** CC BY-NC 4.0 (to be confirmed)  
-- **Citation:** `CITATION.cff` will be added at release  
+- **Dataset release:** - May 2026  
+- **Code** – released under the [MIT License](./LICENSE_code.txt)  
+  You are free to use, modify, and distribute the code with proper attribution.
+- **Data** – released under the [Creative Commons Attribution-NonCommercial 4.0 International License](./LICENSE_data.txt)  
+  The datasets are provided for research and educational use; commercial use is not permitted without explicit permission.  
+- **Citation:** - please cite RACLETTE and the accompanying SASHIMI 2024 paper as specified in [`CITATION.cff`](./CITATION.cff).
+
+**Dataset / Repository**  
+> Dirix, P., Jacobs, L., Buoso, S., & Kozerke, S. (2026).  
+> *RACLETTE: Realistic Synthetic Aortic 4D/5D Flow MRI with Computational Enhancement for Training and Testing Algorithms.*  
+> GitLab Repository: https://gitlab.ethz.ch/ibt-cmr/publications/raclette
+> Version 1.0.0, released May 9, 2026.
+
+**Conference paper**  
+> Dirix, P., Jacobs, L., Buoso, S., & Kozerke, S. (2024, October).  
+> *Synthesizing Scalable CFD-Enhanced Aortic 4D Flow MRI for Assessing Accuracy and Precision of Deep-Learning Image Reconstruction and Segmentation Tasks.*  
+> In *International Workshop on Simulation and Synthesis in Medical Imaging* (pp. 157–166). Cham: Springer Nature Switzerland.  
+> https://doi.org/10.1007/978-3-031-73281-2_15
+
 - **Contact:** please open an issue for questions, feedback, or collaboration requests
 
 ---
