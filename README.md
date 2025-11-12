@@ -17,7 +17,7 @@ The **RACLETTE** dataset combines *Computational Fluid Dynamics (CFD)* simulatio
 
 <figure style="text-align:center;">
   <img src="Documentation/Figures/cardiac_phases_corrected.png" width="70%">
-  <figcaption><em>Figure 1 – Examples of synthetic 4D Flow MRI datasets.</em></figcaption>
+  <figcaption><em>Figure 1 – Examples of synthetic 4D Flow MRI datasets (cardiac motion).</em></figcaption>
 </figure>
 
 ---
@@ -35,15 +35,15 @@ The **RACLETTE** dataset combines *Computational Fluid Dynamics (CFD)* simulatio
 ## Project Status
 
 **Current phase:** data generation and curation in progress  
-**Planned full public release:** **9th May 2026**, aligned with the *ISMRM & ISMRT Annual Meeting 2026*.
+**Planned full public release:** **May 2026**, aligned with the *ISMRM & ISMRT Annual Meeting 2026*.
  
 Data and code will be released progressively as they are finalized and verified.
 
 | Date | Milestone |
 |:------|:-----------|
-| **Q2-Q3/2024**  ✔️| Original CFD-enhancement methodology for synthetic aortic 4D Flow MRI |
+| **Q1-Q3/2024**  ✔️| Original CFD-enhancement methodology for synthetic aortic 4D Flow MRI |
 | **08/2024** ✔️| Demonstration of the potential of synthetic 4D Flow MRI datasets for improving image acquisition ([Scientific Reports](https://www.nature.com/articles/s41598-024-70449-9))|
-| **09/2024** ✔️| Digital twinning of the Circle of Willis using CFD ([ECCOMAS 2024](https://eccomas2024.org/))|
+| **06/2024** ✔️| Digital twinning of the Circle of Willis using CFD ([ECCOMAS 2024](https://eccomas2024.org/))|
 | **10/2024** ✔️| Presentation of the first CFD-enhanced 4D Flow MRI synthetic dataset ([SASHIMI 2024](https://2024.sashimi-workshop.org/))|
 | **10/2024 - 02/2025** ✔️| Aortic 4D Flow MRI data generation trial (~30 virtual subjects) |
 | **09/2025** ✔️| Demonstration of the potential of synthetic 4D Flow MRI datasets for training deep learning segmentation algorithms ([ISMRM 2025](https://www.ismrm.org/25m/)) |
@@ -52,22 +52,26 @@ Data and code will be released progressively as they are finalized and verified.
 | **11/2025** ✔️| Demonstration of the potential of synthetic 5D Flow MRI datasets for training deep learning reconstruction algorithms (submission to [ISMRM 2026](https://www.ismrm.org/26m/)) |
 | **11/2025-05/2026** ⏳| Final data generation for aortic 4D and 5D Flow MRI |
 | **11/2025-05/2026** ⏳| Expansion of synthetic data generation to simulated cerebrovascular virtual subjects |
-| **9 May 2026** ⏳| **Public release (v1.0)** – datasets, loaders, documentation and examples |
+| **5/2026** ⏳| **Public release (v1.0)** – datasets, loaders, documentation and examples |
 | **Post-release** ⏳ | To be announced. |
 ---
 
 
-## Case Study (Teaser)
+## Teaser Example Case
 
 A preview of the upcoming **5D Flow dataset** is available here:
 
-- [ISMRM 2026 Case Study – Free-breathing 5D Flow MRI](./docs/case-studies/ISMRM_2026_Breathing.pdf)
+- [Case Study – Free-breathing 5D Flow MRI](Documentation/FreeBreathingTeaser)
 
-This study demonstrates the integration of realistic respiratory motion into synthetic CFD-based MRI data.  
-Self-gated reconstructions using two to three respiratory bins achieved the lowest velocity errors (nRMSEᵥ ≈ 0.42), illustrating the value of RACLETTE data for benchmarking free-breathing MRI strategies.
+This study demonstrates the integration of realistic respiratory motion into synthetic CFD-enhanced MRI data.  
+Self-gated reconstructions using two to three respiratory bins achieved the lowest velocity errors (nRMSEᵥ ≈ 0.42), illustrating the value of RACLETTE data for benchmarking MRI strategies.
 
-A small teaser sample will be provided under [`data/teasers/`](./data/teasers/) for testing file formats and loaders.
+A small teaser sample is provided under [`FreeBreathingTeaser/data`](Documentation/FreeBreathingTeaser/data) for testing file formats and loaders.
 
+<figure style="text-align:center;">
+  <img src="Documentation/Figures/breathing_phases_corrected.png" width="70%">
+  <figcaption><em>Figure 2 – Examples of synthetic 5D Flow MRI datasets (breathing motion).</em></figcaption>
+</figure>
 ---
 
 ## Goals
@@ -81,20 +85,22 @@ A small teaser sample will be provided under [`data/teasers/`](./data/teasers/) 
 
 ## Related Work
 
-RACLETTE datasets have supported or are associated with several contributions:
-- *SASHIMI 2024* – Presentation of the RACLETTE framework  
-- *ISMRM 2026 (submitted)* – Synthetic 5D Flow MRI for free-breathing reconstruction benchmarking  
-- Ongoing work on turbulence modeling, motion encoding, and physics-informed reconstruction
+RACLETTE type datasets have supported or are associated with several contributions:
+- [*Scientific Reports, 2024*](https://eccomas2024.org/event/contribution/90cb1451-95c7-11ee-8178-000c29ddfc0c) – A CFD-enhanced Cerebrovascular 4D Flow MRI Dataset 
+- [*ECCOMAS, 2024*](https://www.nature.com/articles/s41598-024-70449-9) – Optimizing encoding strategies for 4D Flow MRI of mean and turbulent flow 
+- [*SASHIMI, 2024*](https://link.springer.com/chapter/10.1007/978-3-031-73281-2_15) – Synthesizing Scalable CFD-Enhanced Aortic 4D Flow MRI for Assessing Accuracy and Precision of Deep-Learning Image Reconstruction and Segmentation Tasks  
+- [*ISMRM, 2024*](https://archive.ismrm.org/2024/4776.html) – Neural Network-based Classification of Aortic Stenosis Severity and Velocity Inlet Prediction from Cine 2D Flow MRI 
+- [*ISMRM, 2024*](https://archive.ismrm.org/2024/0091.html) – Impact of flow encoding strategies on velocity and turbulence quantification in 4D flow MRI 
+- [*ISMRM, 2025*](https://archive.ismrm.org/2025/3506.html) – Synthetically trained convolutional neural network vessel segmentation for 4D Flow MRI
+- *ISMRM 2026 (submitted)* – Various submissions.   
 
 ---
 
 ## Release Information
 
-- **Dataset release:** 9 May 2026  
+- **Dataset release:** May 2026  
 - **License:** CC BY-NC 4.0 (to be confirmed)  
 - **Citation:** `CITATION.cff` will be added at release  
 - **Contact:** please open an issue for questions, feedback, or collaboration requests
 
 ---
-
-> *RACLETTE brings together fluid dynamics and MRI physics – bridging simulation realism with imaging reconstruction.*
