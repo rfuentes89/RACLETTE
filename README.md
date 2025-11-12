@@ -6,9 +6,7 @@ This repository will contain code & data currently being curated.
 
 ![Alt text](logo_.png)
 
-<p align="right" width="100%">
-  <img width="33%" src="logo_.png" />
-</p>
+<center> <img width="33%" src="logo_.png" /> <center>
 
 # RACLETTE: **R**ealistic Synthetic **A**ortic 4D/5D Flow MRI with **C**omputational **E**nhancement for **T**raining and **Te**sting Algorithms
 
