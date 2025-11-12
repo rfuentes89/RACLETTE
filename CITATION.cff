@@ -1,0 +1,70 @@
+cff-version: 1.2.0
+message: >
+  If you use RACLETTE or its accompanying code in your research, please cite the
+  dataset and the SASHIMI 2024 paper listed below.
+title: "RACLETTE: Realistic Synthetic Aortic 4D/5D Flow MRI with Computational Enhancement for Training and Testing Algorithms"
+type: dataset
+version: "0.1.0-pre"
+abstract: >
+  RACLETTE is a collection of CFD-enhanced synthetic 4D and 5D Flow MRI datasets
+  for benchmarking reconstruction, segmentation, and hemodynamic quantification methods.
+  This repository will host code and data releases. Public release is planned for
+  the ISMRM & ISMRT Annual Meeting 2026. Code is intended to be licensed under MIT,
+  while datasets will be released under a Creative Commons license (see README).
+repository-code: "https://gitlab.ethz.ch/ibt-cmr/publications/raclette"
+license: "MIT"
+keywords:
+  - synthetic MRI
+  - 4D Flow MRI
+  - 5D Flow MRI
+  - CFD
+  - aorta
+  - cerebrovascular
+  - hemodynamics
+  - dataset
+  - simulation
+
+authors:
+  - family-names: Dirix
+    given-names: Pietro
+    orcid: "https://orcid.org/0000-0002-9566-5157"
+    affiliation: "ETH and University Zurich"
+
+preferred-citation:
+  type: conference-paper
+  title: "Synthesizing Scalable CFD-Enhanced Aortic 4D Flow MRI for Assessing Accuracy and Precision of Deep-Learning Image Reconstruction and Segmentation Tasks"
+  authors:
+    - family-names: Dirix
+      given-names: Pietro
+    - family-names: Jacobs
+      given-names: Luuk
+    - family-names: Buoso
+      given-names: Stefano
+    - family-names: Kozerke
+      given-names: Sebastian
+  collection-title: "International Workshop on Simulation and Synthesis in Medical Imaging"
+  year: 2024
+  pages: "157-166"
+  publisher: "Springer Nature Switzerland"
+  doi: "https://doi.org/10.1007/978-3-031-73281-2_15"
+  url: "https://link.springer.com/chapter/10.1007/978-3-031-73281-2_15"
+
+references:
+  - type: conference-paper
+    title: "Synthesizing Scalable CFD-Enhanced Aortic 4D Flow MRI for Assessing Accuracy and Precision of Deep-Learning Image Reconstruction and Segmentation Tasks"
+    authors:
+      - family-names: Dirix
+        given-names: Pietro
+      - family-names: Jacobs
+        given-names: Luuk
+      - family-names: Buoso
+        given-names: Stefano
+      - family-names: Kozerke
+        given-names: Sebastian
+    collection-title: "International Workshop on Simulation and Synthesis in Medical Imaging"
+    year: 2024
+    pages: "157-166"
+    publisher: "Springer Nature Switzerland"
+    publisher-place: "Cham"
+    doi: "https://doi.org/10.1007/978-3-031-73281-2_15"
+    url: "https://link.springer.com/chapter/10.1007/978-3-031-73281-2_15"
