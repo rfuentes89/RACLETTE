@@ -29,6 +29,14 @@ authors:
     given-names: Pietro
     orcid: "https://orcid.org/0000-0002-9566-5157"
     affiliation: "ETH and University Zurich"
+  - family-names: Buoso
+    given-names: Stefano
+    affiliation: "ETH and University Zurich"
+  - family-names: Kozerke
+    given-names: Sebastian
+    affiliation: "ETH and University Zurich"
+
+
 
 preferred-citation:
   type: conference-paper
@@ -36,12 +44,16 @@ preferred-citation:
   authors:
     - family-names: Dirix
       given-names: Pietro
+      affiliation: "ETH and University Zurich"
     - family-names: Jacobs
       given-names: Luuk
+      affiliation: "ETH and University Zurich"
     - family-names: Buoso
       given-names: Stefano
+      affiliation: "ETH and University Zurich"
     - family-names: Kozerke
       given-names: Sebastian
+      affiliation: "ETH and University Zurich"
   collection-title: "International Workshop on Simulation and Synthesis in Medical Imaging"
   year: 2024
   pages: "157-166"
