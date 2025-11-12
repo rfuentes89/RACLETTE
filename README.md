@@ -39,19 +39,19 @@ Data and code will be released progressively as they are finalized and verified.
 
 | Date | Milestone |
 |:------|:-----------|
-|✅ **Q2-Q3/2024**  | Original CFD-enhancement methodology for synthetic aortic 4D Flow MRI |
+| **Q2-Q3/2024**  ✔️| Original CFD-enhancement methodology for synthetic aortic 4D Flow MRI |
 | **08/2024** ✔️| Demonstration of the potential of synthetic 4D Flow MRI datasets for improving image acquisition ([Scientific Reports](https://www.nature.com/articles/s41598-024-70449-9))|
-| **09/2024** ⏳| Digital twinning of the Circle of Willis using CFD ([ECCOMAS 2024](https://eccomas2024.org/))|
-| **10/2024** | Presentation of the first CFD-enhanced 4D Flow MRI synthetic dataset ([SASHIMI 2024](https://2024.sashimi-workshop.org/))|
-| **10/2024 - 02/2025** | Aortic 4D Flow MRI data generation trial (~30 virtual subjects) |
-| **09/2025** | Demonstration of the potential of synthetic 4D Flow MRI datasets for training deep learning segmentation algorithms ([ISMRM 2025](https://www.ismrm.org/25m/)) |
-| **02 - 11/2025** | Improvements on registration, morphing and data blending |
-| **11/2025** | Addition of breathing motion to expand data generation to 5D Flow MRI (submission to [ISMRM 2026](https://www.ismrm.org/26m/)) |
-| **11/2025** | Demonstration of the potential of synthetic 5D Flow MRI datasets for training deep learning reconstruction algorithms (submission to [ISMRM 2026](https://www.ismrm.org/26m/)) |
-| **11/2025-05/2026** | Final data generation for aortic 4D and 5D Flow MRI |
-| **11/2025-05/2026** | Expansion of synthetic data generation to simulated cerebrovascular virtual subjects |
-| **9 May 2026** | **Public release (v1.0)** – datasets, loaders, documentation and examples |
-| **Post-release** | To be defined. |
+| **09/2024** ✔️| Digital twinning of the Circle of Willis using CFD ([ECCOMAS 2024](https://eccomas2024.org/))|
+| **10/2024** ✔️| Presentation of the first CFD-enhanced 4D Flow MRI synthetic dataset ([SASHIMI 2024](https://2024.sashimi-workshop.org/))|
+| **10/2024 - 02/2025** ✔️| Aortic 4D Flow MRI data generation trial (~30 virtual subjects) |
+| **09/2025** ✔️| Demonstration of the potential of synthetic 4D Flow MRI datasets for training deep learning segmentation algorithms ([ISMRM 2025](https://www.ismrm.org/25m/)) |
+| **02 - 12/2025** ⏳| Improvements on registration, morphing and data blending |
+| **11/2025** ✔️| Addition of breathing motion to expand data generation to 5D Flow MRI (submission to [ISMRM 2026](https://www.ismrm.org/26m/)) |
+| **11/2025** ✔️| Demonstration of the potential of synthetic 5D Flow MRI datasets for training deep learning reconstruction algorithms (submission to [ISMRM 2026](https://www.ismrm.org/26m/)) |
+| **11/2025-05/2026** ⏳| Final data generation for aortic 4D and 5D Flow MRI |
+| **11/2025-05/2026** ⏳| Expansion of synthetic data generation to simulated cerebrovascular virtual subjects |
+| **9 May 2026** ⏳| **Public release (v1.0)** – datasets, loaders, documentation and examples |
+| **Post-release** ⏳ | To be announced. |
 ---
 
 
