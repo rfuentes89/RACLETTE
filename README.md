@@ -1,24 +1,7 @@
-# RACLETTE: **R**ealistic Synthetic **A**ortic 4D Flow MRI with **C**omputationa**l** **E**nhancement for **T**raining and **Te**sting Algorithms
-
-We introduce RACLETTE (**R**ealistic Synthetic **A**ortic 4D Flow MRI with **C**omputationa**l** **E**nhancement for **T**raining and **Te**sting Algorithms), a collection of Computational Fluid Dynamics (CFD)-enhanced Aortic 4D Flow MRI datasets presented at the [9th International Workshop on Simulation and Synthesis in Medical Imaging](https://2024.sashimi-workshop.org/) (SASHIMI 2024). 
-
-This repository will contain code & data currently being curated.
-
-![Alt text](logo_.png)
-
-<center> <img width="33%" src="logo_.png" /> <center>
-
-<p align="center">
-  <img src="logo_.png" alt="RACLETTE teaser" width="600">
-</p>
-
 <div style="text-align:center;">
   <img src="logo_.png" alt="RACLETTE teaser" width="70%">
 </div>
 
-| ![RACLETTE teaser](logo_.png) |
-|:----------------------------------------------------:|
-| *Figure 1 – Example synthetic 5D Flow MRI magnitude frame from RACLETTE.* |
 
 # RACLETTE: **R**ealistic Synthetic **A**ortic 4D/5D Flow MRI with **C**omputational **E**nhancement for **T**raining and **Te**sting Algorithms
 
