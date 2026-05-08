@@ -1,6 +1,6 @@
-# RACLETTE Dataset
+# The Dataset
 
-We introduce RACLETTE (Realistic Synthetic Aortic 4D/5D Flow MRI with Computational Enhancement for Training and Testing Algorithms), a collection of CFD-enhanced synthetic 4D and 5D Flow MRI datasets designed for benchmarking image reconstruction, segmentation, and hemodynamic quantification algorithms. Additional information and tutorials are available at [https://gitlab.ethz.ch/ibt-cmr/publications/raclette](https://gitlab.ethz.ch/ibt-cmr/publications/raclette).
+The RACLETTE dataset can be downloaded from ETHZ's research collection: [http://hdl.handle.net/20.500.11850/799752](http://hdl.handle.net/20.500.11850/799752).
 
 ---
 
