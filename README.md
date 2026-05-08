@@ -26,6 +26,7 @@ The **RACLETTE** dataset combines *Computational Fluid Dynamics (CFD)* simulatio
   <img src="Documentation/Figures/breathing_phases_corrected.png" width="70%">
   <figcaption><em>Figure 2 – Examples of synthetic 4D Flow MRI datasets (breathing motion).</em></figcaption>
 </figure>
+
 ---
 
 ## Goals
@@ -71,6 +72,7 @@ Data and code will be released progressively as they are finalized and verified.
 | **05/2025-09/2026** ⏳| Expansion of synthetic data generation to simulated cerebrovascular virtual subjects |
 | **5/2026** ✔️| **Public release (v1.0)** – datasets, loaders, documentation and examples |
 | **Post-release** ⏳ | To be announced. |
+
 ---
 
 
