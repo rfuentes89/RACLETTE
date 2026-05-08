@@ -22,7 +22,7 @@ The **RACLETTE** dataset combines *Computational Fluid Dynamics (CFD)* simulatio
 
 <figure style="text-align:center;">
   <img src="Documentation/Figures/breathing_phases_corrected.png" width="70%">
-  <figcaption><em>Figure 1 – Examples of synthetic 4D Flow MRI datasets (cardiac motion).</em></figcaption>
+  <figcaption><em>Figure 2 – Examples of synthetic 4D Flow MRI datasets (breathing motion).</em></figcaption>
 </figure>
 ---
 
