@@ -20,6 +20,10 @@ The **RACLETTE** dataset combines *Computational Fluid Dynamics (CFD)* simulatio
   <figcaption><em>Figure 1 – Examples of synthetic 4D Flow MRI datasets (cardiac motion).</em></figcaption>
 </figure>
 
+<figure style="text-align:center;">
+  <img src="Documentation/Figures/breathing_phases_corrected.png" width="70%">
+  <figcaption><em>Figure 1 – Examples of synthetic 4D Flow MRI datasets (cardiac motion).</em></figcaption>
+</figure>
 ---
 
 ## Goals
@@ -31,19 +35,21 @@ The **RACLETTE** dataset combines *Computational Fluid Dynamics (CFD)* simulatio
 
 ---
 
-## Planned Dataset Families
+## Dataset Families
 
 | Dataset | Description | Target size | Status |
 |:---------|:-------------|:-------------|:--------|
-| **Aortic 4D Flow** | Aortic time-resolved synthentic MRI (cardiac motion) | ≈ 120 virtual subjects | Generation in progress |
-| **Aortic 5D Flow** | Aortic respiratory-resolved synthetic MRI (cardiac × breathing motion) | ≈ 30 virtual subjects | Generation in progress |
+| **Aortic 4D Flow** | Aortic time-resolved synthentic MRI (cardiac motion) | 139 virtual subjects | Generated |
+| **Aortic 5D Flow** | Aortic respiratory-resolved synthetic MRI (cardiac × breathing motion) | 25 virtual subjects | Generated |
+| **Aortic 4D Flow for Superresolution** | Aortic time-resolved synthentic MRI (cardiac motion) with paired Lres-Hres | 25 virtual subjects | Generated |
+| **Aortic 4D Flow with icosahedral encoding** | Aortic time-resolved synthentic MRI (cardiac motion) with icosahedral encoding | 25 virtual subjects | Generated |
 | **Cerebrovascular 4D Flow** | Time-resolved synthentic MRI of the Circle of Willis | ≈ 20 virtual subjects | Model preparation |
 
 ---
 
 ## Project Status
 
-**Current phase:** data generation and curation in progress  
+**Current phase:** data generation and curation completed 
 **Planned full public release:** **May 2026**, aligned with the *ISMRM & ISMRT Annual Meeting 2026*.
  
 Data and code will be released progressively as they are finalized and verified.
@@ -56,31 +62,19 @@ Data and code will be released progressively as they are finalized and verified.
 | **10/2024** ✔️| Presentation of the first CFD-enhanced 4D Flow MRI synthetic dataset ([SASHIMI 2024](https://2024.sashimi-workshop.org/))|
 | **10/2024 - 02/2025** ✔️| Aortic 4D Flow MRI data generation trial (~30 virtual subjects) |
 | **09/2025** ✔️| Demonstration of the potential of synthetic 4D Flow MRI datasets for training deep learning segmentation algorithms ([ISMRM 2025](https://www.ismrm.org/25m/)) |
-| **02 - 12/2025** ⏳| Improvements on registration, morphing and data blending |
+| **02 - 12/2025** ✔️| Improvements on registration, morphing and data blending |
 | **11/2025** ✔️| Addition of breathing motion to expand data generation to 5D Flow MRI (submission to [ISMRM 2026](https://www.ismrm.org/26m/)) |
 | **11/2025** ✔️| Demonstration of the potential of synthetic 5D Flow MRI datasets for training deep learning reconstruction algorithms (submission to [ISMRM 2026](https://www.ismrm.org/26m/)) |
-| **11/2025-05/2026** ⏳| Final data generation for aortic 4D and 5D Flow MRI |
-| **11/2025-05/2026** ⏳| Expansion of synthetic data generation to simulated cerebrovascular virtual subjects |
-| **5/2026** ⏳| **Public release (v1.0)** – datasets, loaders, documentation and examples |
+| **11/2025-05/2026** ✔️| Final data generation for aortic 4D and 5D Flow MRI |
+| **05/2025-09/2026** ⏳| Expansion of synthetic data generation to simulated cerebrovascular virtual subjects |
+| **5/2026** ✔️| **Public release (v1.0)** – datasets, loaders, documentation and examples |
 | **Post-release** ⏳ | To be announced. |
 ---
 
 
-## Teaser Example Case
+## Tutorials
 
-A preview of the upcoming **5D Flow dataset** is available here:
-
-- [Case Study – Free-breathing 5D Flow MRI](Documentation/FreeBreathingTeaser)
-
-This study demonstrates the integration of realistic respiratory motion into synthetic CFD-enhanced MRI data.  
-Self-gated reconstructions using two to three respiratory bins have the lowest velocity errors, in agreeming with current clinical 5D Flow binning approaches, illustrating the value of RACLETTE data for benchmarking MRI strategies.
-
-A small teaser sample is provided under [`FreeBreathingTeaser/data`](Documentation/FreeBreathingTeaser/data) for testing file formats and loaders.
-
-<figure style="text-align:center;">
-  <img src="Documentation/Figures/breathing_phases_corrected.png" width="70%">
-  <figcaption><em>Figure 2 – Examples of synthetic 5D Flow MRI datasets (breathing motion).</em></figcaption>
-</figure>
+We are currently working on creating tutorials on how to use the RACLETTE dataset — stay tuned!
 
 ---
 
@@ -93,13 +87,14 @@ RACLETTE type datasets have supported or are associated with several contributio
 - [*ISMRM, 2024*](https://archive.ismrm.org/2024/4776.html) – Neural Network-based Classification of Aortic Stenosis Severity and Velocity Inlet Prediction from Cine 2D Flow MRI 
 - [*ISMRM, 2024*](https://archive.ismrm.org/2024/0091.html) – Impact of flow encoding strategies on velocity and turbulence quantification in 4D flow MRI 
 - [*ISMRM, 2025*](https://archive.ismrm.org/2025/3506.html) – Synthetically trained convolutional neural network vessel segmentation for 4D Flow MRI
+- [*JCMR, 2026*](https://www.sciencedirect.com/science/article/pii/S1097664726000530) - Synthetically trained convolutional neural networks for time-resolved aortic segmentation of 4D flow MRI
 - *ISMRM 2026 (submitted)* – Various submissions.   
 
 ---
 
 ## Release Information
 
-- **Dataset release:** - May 2026  
+- **Dataset release:** - May 2026 --> uploading data... 
 - **Code** – released under the [MIT License](./LICENSE_code.txt)  
   You are free to use, modify, and distribute the code with proper attribution.
 - **Data** – released under the [Creative Commons Attribution-NonCommercial 4.0 International License](./LICENSE_data.txt)  
@@ -110,7 +105,7 @@ RACLETTE type datasets have supported or are associated with several contributio
     > Dirix, P., Buoso, S., & Kozerke, S. (2026).  
     > *RACLETTE: Realistic Synthetic Aortic 4D/5D Flow MRI with Computational Enhancement for Training and Testing Algorithms.*  
     > GitLab Repository: https://gitlab.ethz.ch/ibt-cmr/publications/raclette
-    > Version 1.0.0, released May 9, 2026.
+    > Version 1.0, released May 9, 2026.
 
     **Conference paper**  
     > Dirix, P., Jacobs, L., Buoso, S., & Kozerke, S. (2024, October).  
@@ -118,6 +113,6 @@ RACLETTE type datasets have supported or are associated with several contributio
     > In *International Workshop on Simulation and Synthesis in Medical Imaging* (pp. 157–166). Cham: Springer Nature Switzerland.  
     > https://doi.org/10.1007/978-3-031-73281-2_15
 
-- **Contact:** please open an issue for questions, feedback, or collaboration requests
+- **Contact:** please open an issue for questions or if you detect an mistake in the dataset or you encounter an error in the tutorials. We are very grateful for your feedback and suggestions on how to improve and extend the dataset. Please don't hesitate to reach out if you are interested in collaborating with us. 
 
 ---
