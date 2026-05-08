@@ -99,7 +99,7 @@ RACLETTE type datasets have supported or are associated with several contributio
   You are free to use, modify, and distribute the code with proper attribution.
 - **Data** – released under the [Creative Commons Attribution-NonCommercial 4.0 International License](./LICENSE_data.txt)  
   The datasets are provided for research and educational use; commercial use is not permitted without explicit permission.  
-- **Citation:** - please cite RACLETTE and the accompanying SASHIMI 2024 paper as specified in [`CITATION.cff`](./CITATION.cff).
+- **Citation** – please cite RACLETTE and the accompanying SASHIMI 2024 paper as specified in [`CITATION.cff`](./CITATION.cff).
 
     **Dataset / Repository**  
     > Dirix, P., Buoso, S., & Kozerke, S. (2026).  
@@ -113,6 +113,12 @@ RACLETTE type datasets have supported or are associated with several contributio
     > In *International Workshop on Simulation and Synthesis in Medical Imaging* (pp. 157–166). Cham: Springer Nature Switzerland.  
     > https://doi.org/10.1007/978-3-031-73281-2_15
 
-- **Contact:** please open an issue for questions or if you detect an mistake in the dataset or you encounter an error in the tutorials. We are very grateful for your feedback and suggestions on how to improve and extend the dataset. Please don't hesitate to reach out if you are interested in collaborating with us. 
+- **Contact** – please open an issue for questions or if you detect an mistake in the dataset or you encounter an error in the tutorials. We are very grateful for your feedback and suggestions on how to improve and extend the dataset. Please don't hesitate to reach out if you are interested in collaborating with us. 
+
+---
+
+## Funding
+
+The work was financially supported by grant 325230_197702 of the Swiss National Science Foundation (SNSF) and a Microsoft Joint Swiss Research grant.
 
 ---
