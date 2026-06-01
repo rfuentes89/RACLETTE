@@ -115,8 +115,7 @@ RACLETTE type datasets have supported or are associated with several contributio
     **Conference paper**  
     > Dirix, P., Jacobs, L., Buoso, S., & Kozerke, S. (2024, October).  
     > *Synthesizing Scalable CFD-Enhanced Aortic 4D Flow MRI for Assessing Accuracy and Precision of Deep-Learning Image Reconstruction and Segmentation Tasks.*  
-    > In *International Workshop on Simulation and Synthesis in Medical Imaging* (pp. 157–166). Cham: Springer Nature Switzerland.  
-    > https://doi.org/10.1007/978-3-031-73281-2_15
+    > In *International Workshop on Simulation and Synthesis in Medical Imaging* (pp. 157–166). Cham: Springer Nature Switzerland. https://doi.org/10.1007/978-3-031-73281-2_15
 
 - **Contact** – please open an issue for questions or if you detect an mistake in the dataset or you encounter an error in the tutorials. We are very grateful for your feedback and suggestions on how to improve and extend the dataset. Please don't hesitate to reach out if you are interested in collaborating with us. 
 
