@@ -9,7 +9,7 @@ We introduce **RACLETTE** (**R**ealistic Synthetic **A**ortic 4D/5D Flow MRI wit
 
 The data generation method ([Dirix et al. (a), 2024](https://link.springer.com/chapter/10.1007/978-3-031-73281-2_15)) was originally presented at the [9th International Workshop on Simulation and Synthesis in Medical Imaging (SASHIMI 2024)](https://2024.sashimi-workshop.org/), the project is currently being expanded into a comprehensive, openly available resource for the cardiovascular MRI community.
 
-The RACLETTE dataset can be downloaded from ETHZ's research collection: [http://hdl.handle.net/20.500.11850/799752](http://hdl.handle.net/20.500.11850/799752). The tructure of the dataset as well as details on the available files are described in the [Documentation/DatasetStructure](Documentation/DatasetStructure/). 
+The RACLETTE dataset can be downloaded from ETHZ's research collection: [https://doi.org/10.3929/ethz-c-000799752](https://doi.org/10.3929/ethz-c-000799752). The tructure of the dataset as well as details on the available files are described in the [Documentation/DatasetStructure](Documentation/DatasetStructure/). 
 
 ---
 
