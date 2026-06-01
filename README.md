@@ -117,7 +117,7 @@ RACLETTE type datasets have supported or are associated with several contributio
     > In *International Workshop on Simulation and Synthesis in Medical Imaging* (pp. 157–166). Cham: Springer Nature Switzerland.  
     > https://doi.org/10.1007/978-3-031-73281-2_15
 
-- **Contact** – please open an issue for questions or if you detect an mistake in the dataset or you encounter an error in the tutorials. We are very grateful for your feedback and suggestions on how to improve and extend the dataset. Please don't hesitate to reach out if you are interested in collaborating with us. 
+- **Contact** – please open an issue for questions, if you detect a mistake in the dataset or if you encounter an error in the tutorials. We are very grateful for your feedback and suggestions on how to improve and extend the dataset. Please don't hesitate to reach out if you are interested in collaborating with us. 
 
 ---
 
