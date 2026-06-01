@@ -110,6 +110,7 @@ RACLETTE type datasets have supported or are associated with several contributio
     > *RACLETTE: Realistic Synthetic Aortic 4D/5D Flow MRI with Computational Enhancement for Training and Testing Algorithms.*  
     > GitLab Repository: https://gitlab.ethz.ch/ibt-cmr/publications/raclette
     > Version 1.0, released May 9, 2026.
+    > https://doi.org/10.3929/ethz-c-000799752
 
     **Conference paper**  
     > Dirix, P., Jacobs, L., Buoso, S., & Kozerke, S. (2024, October).  
