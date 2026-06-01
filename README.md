@@ -85,8 +85,8 @@ We are currently working on creating tutorials on how to use the RACLETTE datase
 ## Related Work
 
 RACLETTE type datasets have supported or are associated with several contributions:
-- [*Scientific Reports, 2024*](https://eccomas2024.org/event/contribution/90cb1451-95c7-11ee-8178-000c29ddfc0c) – A CFD-enhanced Cerebrovascular 4D Flow MRI Dataset 
-- [*ECCOMAS, 2024*](https://www.nature.com/articles/s41598-024-70449-9) – Optimizing encoding strategies for 4D Flow MRI of mean and turbulent flow 
+- [*ECCOMAS, 2024*](https://eccomas2024.org/event/contribution/90cb1451-95c7-11ee-8178-000c29ddfc0c) – A CFD-enhanced Cerebrovascular 4D Flow MRI Dataset 
+- [*Scientific Reports, 2024*](https://www.nature.com/articles/s41598-024-70449-9) – Optimizing encoding strategies for 4D Flow MRI of mean and turbulent flow 
 - [*SASHIMI, 2024*](https://link.springer.com/chapter/10.1007/978-3-031-73281-2_15) – Synthesizing Scalable CFD-Enhanced Aortic 4D Flow MRI for Assessing Accuracy and Precision of Deep-Learning Image Reconstruction and Segmentation Tasks  
 - [*ISMRM, 2024*](https://archive.ismrm.org/2024/4776.html) – Neural Network-based Classification of Aortic Stenosis Severity and Velocity Inlet Prediction from Cine 2D Flow MRI 
 - [*ISMRM, 2024*](https://archive.ismrm.org/2024/0091.html) – Impact of flow encoding strategies on velocity and turbulence quantification in 4D flow MRI 
