@@ -78,7 +78,64 @@ Data and code will be released progressively as they are finalized and verified.
 
 ## Tutorials
 
-We are currently working on creating tutorials on how to use the RACLETTE dataset — stay tuned!
+A full set of tutorials is available in the [`Tutorials/`](Tutorials/) folder, covering data
+download, export, post-processing (segmentation, super-resolution, phase unwrapping, turbulence
+encoding), and reconstruction (BART LLR, FlowMRI-Net SSDU). See
+[`Tutorials/README.md`](Tutorials/README.md) for the complete overview.
+
+### Quick Start
+
+Follow the steps below to go from a fresh clone to running your first tutorial. All commands
+are run from the repository root — no need to change directory after the initial clone.
+
+**1. Clone the repository**
+```bash
+git clone https://gitlab.ethz.ch/ibt-cmr/publications/raclette.git
+cd raclette
+```
+
+**2. Create the Python environment**
+
+Requires [Miniconda](https://docs.conda.io/en/latest/miniconda.html) or
+[Anaconda](https://www.anaconda.com/download). The `--auto-cuda` flag detects the CUDA version
+on your machine and installs the matching PyTorch build automatically.
+
+```bash
+Environment/setup_envs.sh pytorch --auto-cuda
+conda activate pyvista_311_pytorch
+```
+
+**3. Install the tutorial repository dependencies**
+
+The following installs all four external repositories from the local archives — no network
+access required. For the best experience and access to all tutorials:
+
+```bash
+Environment/install.sh all unzip
+```
+
+**4. Download the example datasets**
+
+Downloads all four example cases (~16 GB total) from the public RACLETTE WebDAV share.
+Depending on your internet connection this takes between **5 and 30 minutes**.
+
+```bash
+python Tutorials/DataDownload/tutorial_data_download.py
+```
+
+**5. Run your first tutorial**
+
+As an example, the aortic segmentation tutorial applies a pre-trained nnU-Net model to the
+downloaded 4D-flow data and outputs overlay images and metrics:
+
+```bash
+python Tutorials/PostProcessing/Segmentation/tutorial_segmentation.py
+```
+
+Results are written to `Tutorials/PostProcessing/Segmentation/Results/`.
+
+From here, explore any of the other tutorials in [`Tutorials/`](Tutorials/) or start working
+with the data directly using the loaders in [`Scripts/`](Scripts/).
 
 ---
 
@@ -98,6 +155,8 @@ RACLETTE type datasets have supported or are associated with several contributio
 
 ## Release Information
 
+- **Authors** — Pietro Dirix, Stefano Buoso, Sebastian Kozerke
+- **Contributors** — Gloria Wolkerstorfer, Luuk Jacobs, Sébastien Emery
 - **Dataset release:** - May 2026 --> uploading data... 
 - **Code** – released under the [MIT License](./LICENSE_code.txt)  
   You are free to use, modify, and distribute the code with proper attribution.
